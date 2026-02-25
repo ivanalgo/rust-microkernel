@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "kernel",
+    "common",
+    "user/lib/ulib",
+    "user/services/fs",
+    "boot",
+]
+resolver = "2"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
